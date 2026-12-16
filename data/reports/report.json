@@ -1,9 +1,9 @@
 {
   "meta": {
-    "kernel_release": "7.0.0-1020-azure",
+    "kernel_release": "7.0.0-1021-aws",
     "arch": "x86_64",
     "distro": "Ubuntu 26.04.1 LTS",
-    "collected_at": "2026-12-15T22:45:02+00:00",
+    "collected_at": "2026-12-16T14:00:43+00:00",
     "trace_seconds": 5,
     "trace_backend": "none",
     "ran_as_root": false,
@@ -11,10 +11,6 @@
       {
         "reason": "not present",
         "source": "devnode:/dev/bpf"
-      },
-      {
-        "reason": "not present",
-        "source": "devnode:/dev/dri/card0"
       },
       {
         "reason": "not present",
@@ -33,12 +29,52 @@
         "source": "process:10"
       },
       {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/100/exe'",
+        "source": "process:100"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/101/exe'",
+        "source": "process:101"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1013/exe'",
+        "source": "process:1013"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/102/exe'",
+        "source": "process:102"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/103/exe'",
+        "source": "process:103"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/104/exe'",
+        "source": "process:104"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/105/exe'",
+        "source": "process:105"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/106/exe'",
+        "source": "process:106"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/107/exe'",
+        "source": "process:107"
+      },
+      {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/108/exe'",
         "source": "process:108"
       },
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/109/exe'",
         "source": "process:109"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1092/exe'",
+        "source": "process:1092"
       },
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/11/exe'",
@@ -49,152 +85,232 @@
         "source": "process:110"
       },
       {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1107/exe'",
-        "source": "process:1107"
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/111/exe'",
+        "source": "process:111"
       },
       {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1109/exe'",
-        "source": "process:1109"
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/112/exe'",
+        "source": "process:112"
       },
       {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1123/exe'",
-        "source": "process:1123"
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/113/exe'",
+        "source": "process:113"
       },
       {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1131/exe'",
-        "source": "process:1131"
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/114/exe'",
+        "source": "process:114"
       },
       {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1140/exe'",
-        "source": "process:1140"
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/115/exe'",
+        "source": "process:115"
       },
       {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1171/exe'",
-        "source": "process:1171"
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/116/exe'",
+        "source": "process:116"
       },
       {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1176/exe'",
-        "source": "process:1176"
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/117/exe'",
+        "source": "process:117"
       },
       {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1180/exe'",
-        "source": "process:1180"
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/118/exe'",
+        "source": "process:118"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1189/exe'",
+        "source": "process:1189"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/119/exe'",
+        "source": "process:119"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1190/exe'",
+        "source": "process:1190"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1192/exe'",
+        "source": "process:1192"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1196/exe'",
+        "source": "process:1196"
       },
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/12/exe'",
         "source": "process:12"
       },
       {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/120/exe'",
+        "source": "process:120"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1204/exe'",
+        "source": "process:1204"
+      },
+      {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1209/exe'",
         "source": "process:1209"
       },
       {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1227/exe'",
-        "source": "process:1227"
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/121/exe'",
+        "source": "process:121"
       },
       {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1240/exe'",
-        "source": "process:1240"
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1210/exe'",
+        "source": "process:1210"
       },
       {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1266/exe'",
-        "source": "process:1266"
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1213/exe'",
+        "source": "process:1213"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1216/exe'",
+        "source": "process:1216"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/122/exe'",
+        "source": "process:122"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/123/exe'",
+        "source": "process:123"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1230/exe'",
+        "source": "process:1230"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1232/exe'",
+        "source": "process:1232"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/124/exe'",
+        "source": "process:124"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/125/exe'",
+        "source": "process:125"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/126/exe'",
+        "source": "process:126"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1268/exe'",
+        "source": "process:1268"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/127/exe'",
+        "source": "process:127"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1288/exe'",
+        "source": "process:1288"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/129/exe'",
+        "source": "process:129"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1296/exe'",
+        "source": "process:1296"
       },
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/13/exe'",
         "source": "process:13"
       },
       {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1303/exe'",
-        "source": "process:1303"
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1353/exe'",
+        "source": "process:1353"
       },
       {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1307/exe'",
-        "source": "process:1307"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1309/exe'",
-        "source": "process:1309"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1321/exe'",
-        "source": "process:1321"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1327/exe'",
-        "source": "process:1327"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1363/exe'",
-        "source": "process:1363"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1387/exe'",
-        "source": "process:1387"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1398/exe'",
-        "source": "process:1398"
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1360/exe'",
+        "source": "process:1360"
       },
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/14/exe'",
         "source": "process:14"
       },
       {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1448/exe'",
-        "source": "process:1448"
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/140/exe'",
+        "source": "process:140"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/141/exe'",
+        "source": "process:141"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1415/exe'",
+        "source": "process:1415"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1419/exe'",
+        "source": "process:1419"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1455/exe'",
+        "source": "process:1455"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1484/exe'",
+        "source": "process:1484"
       },
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/15/exe'",
         "source": "process:15"
       },
       {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/151/exe'",
-        "source": "process:151"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1518/exe'",
-        "source": "process:1518"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1520/exe'",
-        "source": "process:1520"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1535/exe'",
-        "source": "process:1535"
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1504/exe'",
+        "source": "process:1504"
       },
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/16/exe'",
         "source": "process:16"
       },
       {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/164/exe'",
-        "source": "process:164"
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1641/exe'",
+        "source": "process:1641"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1671/exe'",
+        "source": "process:1671"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1672/exe'",
+        "source": "process:1672"
       },
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/17/exe'",
         "source": "process:17"
       },
       {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/177/exe'",
-        "source": "process:177"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/178/exe'",
-        "source": "process:178"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/179/exe'",
-        "source": "process:179"
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1722/exe'",
+        "source": "process:1722"
       },
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/18/exe'",
         "source": "process:18"
       },
       {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1836/exe'",
+        "source": "process:1836"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1867/exe'",
+        "source": "process:1867"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/1872/exe'",
+        "source": "process:1872"
+      },
+      {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/19/exe'",
         "source": "process:19"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/195/exe'",
+        "source": "process:195"
       },
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/2/exe'",
@@ -205,40 +321,12 @@
         "source": "process:20"
       },
       {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/205/exe'",
-        "source": "process:205"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/207/exe'",
-        "source": "process:207"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/2090/exe'",
-        "source": "process:2090"
-      },
-      {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/21/exe'",
         "source": "process:21"
       },
       {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/2120/exe'",
-        "source": "process:2120"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/2127/exe'",
-        "source": "process:2127"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/215/exe'",
-        "source": "process:215"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/2178/exe'",
-        "source": "process:2178"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/219/exe'",
-        "source": "process:219"
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/2142/exe'",
+        "source": "process:2142"
       },
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/22/exe'",
@@ -247,14 +335,6 @@
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/23/exe'",
         "source": "process:23"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/234/exe'",
-        "source": "process:234"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/236/exe'",
-        "source": "process:236"
       },
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/24/exe'",
@@ -281,14 +361,6 @@
         "source": "process:29"
       },
       {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/296/exe'",
-        "source": "process:296"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/297/exe'",
-        "source": "process:297"
-      },
-      {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/3/exe'",
         "source": "process:3"
       },
@@ -305,10 +377,6 @@
         "source": "process:32"
       },
       {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/322/exe'",
-        "source": "process:322"
-      },
-      {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/33/exe'",
         "source": "process:33"
       },
@@ -321,6 +389,10 @@
         "source": "process:35"
       },
       {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/355/exe'",
+        "source": "process:355"
+      },
+      {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/36/exe'",
         "source": "process:36"
       },
@@ -329,76 +401,16 @@
         "source": "process:37"
       },
       {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/370/exe'",
-        "source": "process:370"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/371/exe'",
-        "source": "process:371"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/372/exe'",
-        "source": "process:372"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/373/exe'",
-        "source": "process:373"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/374/exe'",
-        "source": "process:374"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/379/exe'",
-        "source": "process:379"
-      },
-      {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/38/exe'",
         "source": "process:38"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/380/exe'",
-        "source": "process:380"
       },
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/381/exe'",
         "source": "process:381"
       },
       {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/382/exe'",
-        "source": "process:382"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/383/exe'",
-        "source": "process:383"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/384/exe'",
-        "source": "process:384"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/387/exe'",
-        "source": "process:387"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/388/exe'",
-        "source": "process:388"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/389/exe'",
-        "source": "process:389"
-      },
-      {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/39/exe'",
         "source": "process:39"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/390/exe'",
-        "source": "process:390"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/391/exe'",
-        "source": "process:391"
       },
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/4/exe'",
@@ -413,10 +425,6 @@
         "source": "process:41"
       },
       {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/419/exe'",
-        "source": "process:419"
-      },
-      {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/42/exe'",
         "source": "process:42"
       },
@@ -425,28 +433,20 @@
         "source": "process:43"
       },
       {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/439/exe'",
-        "source": "process:439"
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/436/exe'",
+        "source": "process:436"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/437/exe'",
+        "source": "process:437"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/438/exe'",
+        "source": "process:438"
       },
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/44/exe'",
         "source": "process:44"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/440/exe'",
-        "source": "process:440"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/445/exe'",
-        "source": "process:445"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/446/exe'",
-        "source": "process:446"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/447/exe'",
-        "source": "process:447"
       },
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/45/exe'",
@@ -465,8 +465,20 @@
         "source": "process:48"
       },
       {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/489/exe'",
+        "source": "process:489"
+      },
+      {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/49/exe'",
         "source": "process:49"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/492/exe'",
+        "source": "process:492"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/493/exe'",
+        "source": "process:493"
       },
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/5/exe'",
@@ -489,16 +501,20 @@
         "source": "process:53"
       },
       {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/535/exe'",
-        "source": "process:535"
-      },
-      {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/54/exe'",
         "source": "process:54"
       },
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/55/exe'",
         "source": "process:55"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/557/exe'",
+        "source": "process:557"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/558/exe'",
+        "source": "process:558"
       },
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/56/exe'",
@@ -529,6 +545,10 @@
         "source": "process:61"
       },
       {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/612/exe'",
+        "source": "process:612"
+      },
+      {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/62/exe'",
         "source": "process:62"
       },
@@ -541,16 +561,48 @@
         "source": "process:64"
       },
       {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/647/exe'",
+        "source": "process:647"
+      },
+      {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/65/exe'",
         "source": "process:65"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/651/exe'",
+        "source": "process:651"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/654/exe'",
+        "source": "process:654"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/655/exe'",
+        "source": "process:655"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/657/exe'",
+        "source": "process:657"
       },
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/66/exe'",
         "source": "process:66"
       },
       {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/664/exe'",
+        "source": "process:664"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/666/exe'",
+        "source": "process:666"
+      },
+      {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/67/exe'",
         "source": "process:67"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/679/exe'",
+        "source": "process:679"
       },
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/68/exe'",
@@ -571,10 +623,6 @@
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/71/exe'",
         "source": "process:71"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/718/exe'",
-        "source": "process:718"
       },
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/72/exe'",
@@ -601,8 +649,20 @@
         "source": "process:77"
       },
       {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/775/exe'",
+        "source": "process:775"
+      },
+      {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/78/exe'",
         "source": "process:78"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/783/exe'",
+        "source": "process:783"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/784/exe'",
+        "source": "process:784"
       },
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/79/exe'",
@@ -619,10 +679,6 @@
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/81/exe'",
         "source": "process:81"
-      },
-      {
-        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/816/exe'",
-        "source": "process:816"
       },
       {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/82/exe'",
@@ -685,8 +741,20 @@
         "source": "process:95"
       },
       {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/96/exe'",
+        "source": "process:96"
+      },
+      {
         "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/97/exe'",
         "source": "process:97"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/98/exe'",
+        "source": "process:98"
+      },
+      {
+        "reason": "exe unreadable: [Errno 13] Permission denied: '/proc/99/exe'",
+        "source": "process:99"
       },
       {
         "reason": "RuntimeError: perf exited 255",
@@ -838,10 +906,10 @@
       "name": "bluetooth",
       "subsystem": "bluetooth",
       "weight": 6.0,
-      "present": true,
-      "reachable_unpriv": true,
+      "present": false,
+      "reachable_unpriv": false,
       "used": false,
-      "gate_reason": "not loaded but autoloadable via modules.dep (bluetooth)",
+      "gate_reason": "not present on host",
       "cve_clusters": [
         "bluetooth-parsing"
       ],
@@ -1084,10 +1152,10 @@
   ],
   "workloads": [
     {
-      "id": "w.Runner.Listener_home_runner_actions-runner_cached_2.338.2_bin_Runner.Listener",
+      "id": "w.Runner.Listener_home_runner_actions-runner_extracted_bin_Runner.Listener",
       "comm": "Runner.Listener",
       "pids": [
-        2183
+        2125
       ],
       "uid": 1001,
       "caps_effective": [],
@@ -1095,10 +1163,10 @@
       "touches": []
     },
     {
-      "id": "w.Runner.Worker_home_runner_actions-runner_cached_2.338.2_bin_Runner.Worker",
+      "id": "w.Runner.Worker_home_runner_actions-runner_extracted_bin_Runner.Worker",
       "comm": "Runner.Worker",
       "pids": [
-        2204
+        2146
       ],
       "uid": 1001,
       "caps_effective": [],
@@ -1109,8 +1177,8 @@
       "id": "w.bash_usr_bin_bash",
       "comm": "bash",
       "pids": [
-        2376,
-        2481
+        2317,
+        2421
       ],
       "uid": 1001,
       "caps_effective": [],
@@ -1121,7 +1189,7 @@
       "id": "w.hosted-compute-_opt_hca_hosted-compute-agent",
       "comm": "hosted-compute-",
       "pids": [
-        2092
+        1838
       ],
       "uid": 1001,
       "caps_effective": [],
@@ -1132,8 +1200,8 @@
       "id": "w.python_opt_hostedtoolcache_Python_3.11.18_x64_bin_python3.11",
       "comm": "python",
       "pids": [
-        2375,
-        2483
+        2316,
+        2422
       ],
       "uid": 1001,
       "caps_effective": [],
@@ -1144,7 +1212,7 @@
       "id": "w.sleep_usr_lib_cargo_bin_coreutils_sleep",
       "comm": "sleep",
       "pids": [
-        2480
+        2425
       ],
       "uid": 1001,
       "caps_effective": [],
@@ -1154,7 +1222,7 @@
   ],
   "ledger": [
     {
-      "workload_id": "w.Runner.Listener_home_runner_actions-runner_cached_2.338.2_bin_Runner.Listener",
+      "workload_id": "w.Runner.Listener_home_runner_actions-runner_extracted_bin_Runner.Listener",
       "surface_debt": 0,
       "marginal_contribution": 0,
       "sole_owner_elements": [],
@@ -1163,7 +1231,7 @@
       "explanation": ""
     },
     {
-      "workload_id": "w.Runner.Worker_home_runner_actions-runner_cached_2.338.2_bin_Runner.Worker",
+      "workload_id": "w.Runner.Worker_home_runner_actions-runner_extracted_bin_Runner.Worker",
       "surface_debt": 0,
       "marginal_contribution": 0,
       "sole_owner_elements": [],
@@ -1211,7 +1279,6 @@
   "orphaned": {
     "elements": [
       "dev.kvm",
-      "mod.bluetooth",
       "mod.firewire_core",
       "mod.legacy_fs",
       "mod.n_hdlc",
@@ -1220,15 +1287,14 @@
       "mod.usb_storage",
       "ns.userns_unpriv"
     ],
-    "total_weight": 56.5,
-    "cves_neutralizable": 10
+    "total_weight": 50.5,
+    "cves_neutralizable": 9
   },
   "plan": [
     {
       "step": 1,
       "action": "blacklist_module",
       "targets": [
-        "bluetooth",
         "cramfs",
         "firewire-core",
         "freevxfs",
@@ -1240,15 +1306,15 @@
         "udf",
         "usb-storage"
       ],
-      "cves_killed": 5,
-      "weight_removed": 40.0,
+      "cves_killed": 4,
+      "weight_removed": 34.0,
       "breakage_risk": "none",
       "breakage_note": "Every target is orphaned: no live workload touched any of them during the observation window.",
       "detection": "modprobe <target>; systemctl --failed; journalctl -p err -b --no-pager | tail -50",
       "requires_reboot": false,
       "artifact": {
         "path": "/etc/modprobe.d/ksl-blacklist.conf",
-        "content": "# generated by kernel-surface-ledger - review before applying - revert: rm /etc/modprobe.d/ksl-blacklist.conf && update-initramfs -u\n# blacklist alone does not prevent explicit insertion or autoload, so each\n# module also gets an install override pointing at /bin/false.\n\nblacklist bluetooth\ninstall bluetooth /bin/false\nblacklist cramfs\ninstall cramfs /bin/false\nblacklist firewire-core\ninstall firewire-core /bin/false\nblacklist freevxfs\ninstall freevxfs /bin/false\nblacklist hfsplus\ninstall hfsplus /bin/false\nblacklist jffs2\ninstall jffs2 /bin/false\nblacklist n_hdlc\ninstall n_hdlc /bin/false\nblacklist rds\ninstall rds /bin/false\nblacklist tipc\ninstall tipc /bin/false\nblacklist udf\ninstall udf /bin/false\nblacklist usb-storage\ninstall usb-storage /bin/false\n"
+        "content": "# generated by kernel-surface-ledger - review before applying - revert: rm /etc/modprobe.d/ksl-blacklist.conf && update-initramfs -u\n# blacklist alone does not prevent explicit insertion or autoload, so each\n# module also gets an install override pointing at /bin/false.\n\nblacklist cramfs\ninstall cramfs /bin/false\nblacklist firewire-core\ninstall firewire-core /bin/false\nblacklist freevxfs\ninstall freevxfs /bin/false\nblacklist hfsplus\ninstall hfsplus /bin/false\nblacklist jffs2\ninstall jffs2 /bin/false\nblacklist n_hdlc\ninstall n_hdlc /bin/false\nblacklist rds\ninstall rds /bin/false\nblacklist tipc\ninstall tipc /bin/false\nblacklist udf\ninstall udf /bin/false\nblacklist usb-storage\ninstall usb-storage /bin/false\n"
       },
       "revert": "rm /etc/modprobe.d/ksl-blacklist.conf && update-initramfs -u"
     },
@@ -1329,9 +1395,9 @@
   ],
   "score": {
     "total_surface_weight": 149.0,
-    "reachable_surface_weight": 90.0,
-    "reachable_cve_count": 17,
-    "orphan_ratio": 0.628,
+    "reachable_surface_weight": 84.0,
+    "reachable_cve_count": 16,
+    "orphan_ratio": 0.601,
     "projected_after_plan": {
       "reachable_surface_weight": 21.0,
       "reachable_cve_count": 6
